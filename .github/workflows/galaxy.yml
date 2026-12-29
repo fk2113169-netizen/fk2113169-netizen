@@ -1,0 +1,68 @@
+name: Galaxy
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "20 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      question:
+        description: A sample question to show (leave empty to rebuild the index)
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time. Each run answers every waiting question, so none is lost.
+concurrency:
+  group: galaxy
+
+jobs:
+  sky:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'ask:') || startsWith(github.event.issue.title, 'Ask:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      FASTEMBED_CACHE_PATH: /home/runner/.cache/fastembed
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: galaxy/requirements.txt
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /home/runner/.cache/fastembed
+          key: minilm-1
+      - run: pip install -q -r galaxy/requirements.txt
+
+      - name: Rebuild the index
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.question == '')
+        run: python galaxy/build_index.py && python galaxy/ask.py draw
+
+      - name: Show a sample question
+        if: github.event_name == 'workflow_dispatch' && inputs.question != ''
+        env:
+          QUESTION: ${{ inputs.question }}
+        run: python galaxy/ask.py say "$QUESTION"
+
+      - name: Answer waiting questions
+        run: python galaxy/ask.py issues
+
+      - name: Save the new sky
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md sky data
+          git diff --cached --quiet && exit 0
+          git commit -qm "New question in the sky"
+          git pull -q --rebase
+          git push -q
+
+      - name: Reply
+        run: python galaxy/ask.py reply

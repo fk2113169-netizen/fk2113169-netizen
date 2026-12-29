@@ -1,465 +1,53 @@
-<!-- 
-   █████╗ ██╗    ██╗███████╗███████╗ █████╗ ██╗██╗   ██╗███████╗
-  ██╔══██╗██║    ██║██╔════╝██╔════╝██╔══██╗██║██║   ██║██╔════╝
-  ███████║██║ █╗ ██║███████╗█████╗  ███████║██║██║   ██║███████╗
-  ██╔══██║██║███╗██║╚════██║██╔══╝  ██╔══██║██║██║   ██║╚════██║
-  ██║  ██║╚███╔███╔╝███████║███████╗██║  ██║██║╚██████╔╝███████║
-  ╚═╝  ╚═╝ ╚══╝╚══╝ ╚══════╝╚══════╝╚═╝  ╚═╝╚═╝ ╚═════╝ ╚══════╝
--->
+<!-- sky -->
+<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/galaxy-21fc99cb17.svg" width="100%" alt="A map of my code. Every dot is a piece of a project. Click to ask it something."></a>
 
-<div align="center">
-  
-<!-- ANIMATED HEADER WITH GRADIENT WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=200&section=header&text=Faraz%20Ahmed&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=35&desc=AI%20Systems%20Engineer%20%7C%20Agentic%20Workflow%20Developer%20%7C%20SaaS%20Builder&descAlignY=55&descSize=16&descColor=8b949e"/>
+Sample question: <b>live location tracking</b>
 
-<!-- ANIMATED TYPING SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=45&lines=Building+AI-Driven+Solutions+%F0%9F%A4%96;Shipping+Modern+SaaS+Platforms+%F0%9F%9A%80;Automating+Complex+Workflows+⚡" alt="Typing SVG" />
+| Match | Project | Where |
+| --- | --- | --- |
+| 0.52 | MEDride | [app/src/main/java/com/example/data/backend/RealtimeBiddingEngine.kt](https://github.com/fk2113169-netizen/MED-RIDE/blob/main/app/src/main/java/com/example/data/backend/RealtimeBiddingEngine.kt#L321-L360), lines 321 to 360 |
+| 0.50 | MEDride | [backend/README.md](https://github.com/fk2113169-netizen/MED-RIDE/blob/main/backend/README.md?plain=1#L161-L200), lines 161 to 200 |
+| 0.41 | MEDride | [app/src/main/java/com/example/data/RideViewModel.kt](https://github.com/fk2113169-netizen/MED-RIDE/blob/main/app/src/main/java/com/example/data/RideViewModel.kt#L601-L640), lines 601 to 640 |
+<!-- /sky -->
 
-<br/>
+**Ask it yourself:** [reply to reviews in urdu](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20reply%20to%20reviews%20in%20urdu&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [explain a model decision](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20explain%20a%20model%20decision&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [hand tracking in the browser](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20hand%20tracking%20in%20the%20browser&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [your own question](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.)
 
-<!-- PROFILE METRICS -->
 <p>
-  <img src="https://img.shields.io/badge/CS%20Student-IQRA%20University-58a6ff?style=flat-square" alt="Education"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-238636?style=flat-square" alt="Location"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Automation-e3b341?style=flat-square" alt="Focus"/>
+<a href="https://knot-team.vercel.app"><img src="sky/knot.svg" width="49%" alt="Knot: my student team reports to an AI"></a> <a href="https://frreviews.vercel.app"><img src="sky/frreviews.svg" width="49%" alt="FRreviews: catches the review before they walk out"></a>
+<a href="https://github.com/fk2113169-netizen/Ayini"><img src="sky/ayini.svg" width="49%" alt="Ayini: the Constitution of Pakistan, ready to answer"></a> <a href="https://github.com/fk2113169-netizen/MED-RIDE"><img src="sky/medride.svg" width="49%" alt="MEDride: the rider names a price"></a>
+<a href="https://aurajob.vercel.app"><img src="sky/aurajob.svg" width="49%" alt="AuraJob: one CV in, matching jobs and a letter out"></a> <a href="https://github.com/fk2113169-netizen/TerraformAgent"><img src="sky/terra.svg" width="49%" alt="Terra: repairs a failed Terraform run"></a>
 </p>
 
-</div>
+<img src="sky/languages.svg" width="100%" alt="Programming languages as planets. TypeScript, C#, Python, JavaScript, Kotlin, SQL, GLSL, HCL, C++ and Java.">
 
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<details>
+<summary><b>What I built with each language</b></summary>
 
-<!-- PROFESSIONAL INTRODUCTION -->
-<div align="center">
+| Language | Projects |
+| --- | --- |
+| Python | [Ayini](https://github.com/fk2113169-netizen/Ayini), [Fraud Detection](https://github.com/fk2113169-netizen/Fraud-Detection-project), [Churn Engine](https://github.com/fk2113169-netizen/customer-churn-retention-engine), [EcoMatch](https://github.com/fk2113169-netizen/Eco-MatchAi) |
+| TypeScript | [FRreviews](https://github.com/fk2113169-netizen/FRreviews), [AuraJob](https://github.com/fk2113169-netizen/Aurajob-s), [Terra](https://github.com/fk2113169-netizen/TerraformAgent) |
+| JavaScript | [Knot](https://knot-team.vercel.app), [Noir Bloom](https://github.com/fk2113169-netizen/Gesture-controlled-flower), [AR Particles](https://github.com/fk2113169-netizen/AR-Hand) |
+| C# | [Terra](https://github.com/fk2113169-netizen/TerraformAgent), [School LMS](https://github.com/fk2113169-netizen/School-LMS-) |
+| Kotlin | [MEDride](https://github.com/fk2113169-netizen/MED-RIDE) |
+| SQL | [Knot](https://knot-team.vercel.app), [MEDride](https://github.com/fk2113169-netizen/MED-RIDE) |
 
-## About Me
-
-</div>
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name = "Faraz Ahmed"
-        self.title = "AI Systems Engineer"
-        self.location = "Islamabad, Pakistan"
-        self.email = "farazahmed54@gmail.com"
-        self.phone = "+92 333 7393471"
-        
-    expertise = {
-        "ai_frameworks": ["Claude", "Google AI Studio", "n8n"],
-        "languages": ["Python", "Java", "C++"],
-        "backend": ["Supabase", "Node.js", "FastAPI"],
-        "automation": ["n8n", "Make.com", "Zapier", "Pipedream"],
-        "deployment": ["Vercel", "Replit", "GitHub Actions"],
-        "specializations": [
-            "Agentic AI Workflows",
-            "B2B SaaS Architecture",
-            "AI-Assisted Development",
-            "System Design & DSA"
-        ]
-    }
-    
-    current_project = "Enterprise AI Automation Solutions"
-    
-    def vibe_code(self):
-        return "Rapid deployment with AI assistance 🚀"
-```
-
-</td>
-<td width="45%" valign="top">
-
-<div align="center">
-
-### Quick Links
-
-<br/>
-
-<a href="https://faraz-portfolio-chi.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-
-<br/><br/>
-
-### Tech Arsenal
-
-<br/>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI%2FML-FF6B6B?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agentic%20AI-58a6ff?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/SaaS-238636?style=flat-square&logo=heroku&logoColor=white"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/n8n-E74C3C?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Make-000000?style=flat-square&logo=make&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- TECH STACK SECTION -->
-<div align="center">
-
-## Technology Stack
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<!-- FRONTEND DEVELOPMENT -->
-<details open>
-<summary><b>🎨 Frontend Development</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,flutter,tailwind,html,css&perline=7&theme=dark" />
-<br/><br/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<br/><br/>
+Planet sizes leave out HTML, CSS and notebooks.
 </details>
 
-<!-- AI & MACHINE LEARNING -->
-<details open>
-<summary><b>🤖 AI & Machine Learning</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/Claude-000000?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20AI-4285F4?style=flat-square&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-FF6B6B?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agentic%20Workflows-58a6ff?style=flat-square&logoColor=white"/>
-<br/><br/>
+<img src="sky/tools.svg" width="100%" alt="Tools as constellations: AI, Building, Automation, Data and hosting. Studies Computer Science at Iqra University, Islamabad. Speaks Balochi, Urdu, English and Sindhi.">
+
+<details>
+<summary><b>How the search works</b></summary>
+
+1. A script reads my public repos and cuts the files into pieces of up to 40 lines.
+2. A small language model, MiniLM, turns each piece into 384 numbers that stand for its meaning. Similar projects end up near each other in the picture.
+3. Your question opens an issue. GitHub Actions matches its words, then its meaning, and scores every piece.
+4. The three best matches are drawn in the sky and sent back to you with links to the exact lines.
+
+The index is rebuilt every Monday. Knot's code is private, so only what its public page says is in the sky. The code is in [galaxy](galaxy).
 </details>
 
-<!-- PROGRAMMING LANGUAGES -->
-<details open>
-<summary><b>💻 Programming Languages</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,typescript&perline=5&theme=dark" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<br/><br/>
-</details>
-
-<!-- BACKEND & DATABASES -->
-<details open>
-<summary><b>🗄️ Backend & Databases</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=supabase,nodejs,fastapi,postgres&perline=4&theme=dark" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<br/><br/>
-</details>
-
-<!-- AUTOMATION & INTEGRATION -->
-<details open>
-<summary><b>⚙️ Automation & Integration</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/n8n-E74C3C?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Make.com-000000?style=flat-square&logo=make&logoColor=white"/>
-<img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pipedream-008800?style=flat-square&logoColor=white"/>
-<br/><br/>
-</details>
-
-<!-- DEPLOYMENT & TOOLS -->
-<details open>
-<summary><b>🚀 Deployment & Tools</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=vercel,github,git,vscode&perline=4&theme=dark" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-<br/><br/>
-</details>
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- FEATURED PROJECTS -->
-<div align="center">
-
-## Featured Projects
-
-</div>
-
-<br/>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="33%">
-<br/>
-<img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-<br/><br/>
-<b>AnswerEnginePro</b>
-<br/>
-<sub>Next.js + React SaaS platform<br/>Answer Engine Optimization (AEO)<br/>Tailwind CSS • Full-stack deployment</sub>
-<br/><br/>
-</td>
-<td align="center" width="33%">
-<br/>
-<img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"/>
-<br/><br/>
-<b>Semantic-Stream</b>
-<br/>
-<sub>TypeScript token compression engine<br/>for LLM optimization on GitHub<br/>Performance-focused architecture</sub>
-<br/><br/>
-</td>
-<td align="center" width="33%">
-<br/>
-<img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"/>
-<br/><br/>
-<b>ChessHub</b>
-<br/>
-<sub>Flutter + Supabase community platform<br/>Pakistani chess enthusiasts<br/>Tournaments & competitive rankings</sub>
-<br/><br/>
-</td>
-</tr>
-</table>
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- SPECIALIZATIONS -->
-<div align="center">
-
-## Core Competencies
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| Specialization | Description |
-|---|---|
-| 🤖 **Agentic AI** | Building autonomous AI workflows and intelligent automation systems |
-| 💼 **B2B SaaS** | End-to-end SaaS architecture, deployment, and scalability |
-| ⚡ **Vibe Coding** | Rapid AI-assisted development with high-level abstractions |
-| 🔄 **Workflow Automation** | n8n, Make.com, and custom integration pipelines |
-| 🏗️ **System Design** | Scalable architecture, DSA, and low-level logic optimization |
-| 📊 **Data Integration** | Supabase, PostgreSQL, and real-time data pipelines |
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- EXPERIENCE & EDUCATION -->
-<div align="center">
-
-## Education & Background
-
-</div>
-
-<br/>
-
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🎓 Education
-
-**IQRA University, Islamabad**  
-Bachelor of Science in Computer Science  
-*Feb 2024 – Mar 2028*
-
-**Core Focus:**
-- Data Structures & Algorithms
-- System Architecture
-- AI & Machine Learning
-- Software Engineering
-
-</td>
-<td width="50%">
-
-### 💼 Experience
-
-**Digital Marketer** (Freelance)  
-*Jan 2024 – Feb 2024*
-
-- AI-driven growth strategies
-- Strategic problem solving
-- Workflow automation
-- AEO strategy integration
-
-**Technical Leadership**
-- Workshop host (200+ attendees)
-- GitHub profile optimization
-- Vibe Coding methodology
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- CONTRIBUTION SNAKE -->
-<div align="center">
-
-## Contribution Activity
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- CONNECT SECTION -->
-<div align="center">
-
-## Let's Connect & Collaborate
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="mailto:farazahmed54@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-&nbsp;
-<a href="https://faraz-portfolio-chi.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-&nbsp;
-<a href="https://github.com/fk2113169-netizen">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/faraz-ahmed-78b69b29b?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<br/><br/>
-
-**📱 Phone:** +92 333 7393471  
-**📧 Email:** farazahmed54@gmail.com
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- INTERESTS & HOBBIES -->
-<div align="center">
-
-## Beyond Code
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| Interest | Passion |
-|---|---|
-| 📚 | Book Reading & Knowledge Building |
-| ♟️ | Chess Strategy & Competitive Play |
-| 💪 | Bodybuilding & Fitness |
-| 🥊 | Boxing Training |
-| 🏏 | Cricket |
-| 🏸 | Badminton |
-| 📸 | Photography & Visual Storytelling |
-
-**Languages:** Balochi • Urdu • English • Sindhi
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- QUOTE -->
-<div align="center">
-
-## Philosophy
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=2000&color=58a6ff&center=true&vCenter=true&width=600&height=80&lines=Automating+complexity+with+elegant+AI+solutions;Shipping+products+that+matter;Building+the+future%2C+one+workflow+at+a+time" alt="Philosophy"/>
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- DEVELOPER QUOTE -->
-<div align="center">
-
-## Developer Quote of the Day
-
-<br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote"/>
-
-</div>
-
-<br/>
-
-<!-- ANIMATED LINE -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer"/>
-
-<!-- FOOTER TEXT -->
-<div align="center">
-  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=4000&pause=1000&color=6e7681&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+Let%27s+build+something+amazing+together.;Open+to+collaboration+on+AI+projects+%F0%9F%9A%80" alt="Footer"/>
-
-</div>
+<p>
+<a href="https://faraz-portfolio-chi.vercel.app"><img src="sky/portfolio.svg" width="49%" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/faraz-ahmed-78b69b29b"><img src="sky/linkedin.svg" width="49%" alt="LinkedIn"></a>
+</p>
