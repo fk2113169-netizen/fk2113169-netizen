@@ -3,7 +3,7 @@ import json, subprocess
 from common import DATA, OWNER
 
 FILE = DATA / "activity.json"
-QUERY = ('{user(login:"%s"){repositories(privacy:PUBLIC){totalCount} contributionsCollection{contributionCalendar'
+QUERY = ('{user(login:"%s"){repositories(privacy:PUBLIC,ownerAffiliations:OWNER){totalCount} contributionsCollection{contributionCalendar'
          '{weeks{contributionDays{date contributionCount}}}}}}' % OWNER)
 
 
