@@ -1,13 +1,13 @@
 <!-- sky -->
-<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/galaxy-b3ff13f5db.svg" width="100%" alt="A map of my code. Every dot is a piece of a project. Click to ask it something."></a>
+<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/galaxy-48746b3c46.svg" width="100%" alt="A map of my code. Every dot is a piece of a project. Click to ask it something."></a>
 
-Sample question: <b>live location tracking</b>
+<b>@fk2113169-netizen</b> asked <b>explain a model decision</b>
 
 | Match | Project | Where |
 | --- | --- | --- |
-| 0.52 | MEDride | [app/src/main/java/com/example/data/backend/RealtimeBiddingEngine.kt](https://github.com/fk2113169-netizen/MED-RIDE/blob/main/app/src/main/java/com/example/data/backend/RealtimeBiddingEngine.kt#L321-L360), lines 321 to 360 |
-| 0.50 | MEDride | [backend/README.md](https://github.com/fk2113169-netizen/MED-RIDE/blob/main/backend/README.md?plain=1#L161-L200), lines 161 to 200 |
-| 0.41 | MEDride | [app/src/main/java/com/example/data/RideViewModel.kt](https://github.com/fk2113169-netizen/MED-RIDE/blob/main/app/src/main/java/com/example/data/RideViewModel.kt#L601-L640), lines 601 to 640 |
+| 0.43 | Fraud Detection | [src/build_notebook.py](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/src/build_notebook.py#L201-L240), lines 201 to 240 |
+| 0.42 | Fraud Detection | [src/train.py](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/src/train.py#L561-L600), lines 561 to 600 |
+| 0.42 | Fraud Detection | [SUMMARY.md](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/SUMMARY.md?plain=1#L41-L73), lines 41 to 73 |
 <!-- /sky -->
 
 **Ask it yourself:** [reply to reviews in urdu](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20reply%20to%20reviews%20in%20urdu&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [explain a model decision](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20explain%20a%20model%20decision&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [hand tracking in the browser](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20hand%20tracking%20in%20the%20browser&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [your own question](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.)
