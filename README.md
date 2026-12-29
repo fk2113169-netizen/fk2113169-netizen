@@ -5,8 +5,8 @@
 
 | Match | Project | Where |
 | --- | --- | --- |
-| 0.43 | Fraud Detection | [src/build_notebook.py](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/src/build_notebook.py#L201-L240), lines 201 to 240 |
-| 0.42 | Fraud Detection | [src/train.py](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/src/train.py#L561-L600), lines 561 to 600 |
+| 0.43 | Fraud Detection | [build_notebook.py](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/src/build_notebook.py#L201-L240), lines 201 to 240 |
+| 0.42 | Fraud Detection | [train.py](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/src/train.py#L561-L600), lines 561 to 600 |
 | 0.42 | Fraud Detection | [SUMMARY.md](https://github.com/fk2113169-netizen/Fraud-Detection-project/blob/main/SUMMARY.md?plain=1#L41-L73), lines 41 to 73 |
 <!-- /sky -->
 
