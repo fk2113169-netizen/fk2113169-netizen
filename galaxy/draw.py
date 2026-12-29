@@ -174,7 +174,7 @@ def place(pts, G, boxes, wide):
                 if bx < 16 or bx + wide > 884 or by < 130 or by + 44 > 1008:
                     continue
                 hit = sum(1 for b in boxes if bx < b[2] + 6 and bx + wide > b[0] - 6 and by < b[3] + 4 and by + 44 > b[1] - 4)
-                hit += sum(1 for b in boxes if b[0] - 22 < x < b[2] + 22 and b[1] - 22 < y < b[3] + 22)
+                hit += sum(1 for b in boxes if b[0] - 34 < x < b[2] + 34 and b[1] - 30 < y < b[3] + 30)
                 hit += sum(1 for p in pts if bx - 16 < p[0] < bx + wide + 16 and by - 16 < p[1] < by + 60)
                 hit += .12 * sum(1 for g in G if math.hypot(max(bx - g["x"], 0, g["x"] - bx - wide), max(by - g["y"], 0, g["y"] - by - 44)) < g["r"] - 6)
                 cover = 0
