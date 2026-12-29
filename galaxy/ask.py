@@ -71,7 +71,7 @@ def table(index, hits):
     for h, s in hits:
         p = index["pieces"][h]
         url, label = where(p)
-        label = label.replace("|", " ").replace("`", "")
+        label = label.rsplit("/", 1)[-1].replace("|", " ").replace("`", "")
         lines = f", lines {p[3]} to {p[4]}" if p[3] else ""
         rows.append(f"| {s:.2f} | {NAMES.get(p[0], (p[0],))[0]} | [{label}]({url}){lines} |")
     return "\n".join(rows)
