@@ -1,5 +1,5 @@
 <!-- sky -->
-<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/galaxy-21fc99cb17.svg" width="100%" alt="A map of my code. Every dot is a piece of a project. Click to ask it something."></a>
+<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/galaxy-b3ff13f5db.svg" width="100%" alt="A map of my code. Every dot is a piece of a project. Click to ask it something."></a>
 
 Sample question: <b>live location tracking</b>
 
