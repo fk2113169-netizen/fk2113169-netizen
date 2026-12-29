@@ -30,8 +30,9 @@ WORD = re.compile(r"[a-z][a-z0-9+#]*")
 
 
 def words(text):
+    text = re.sub(r"\S+@\S+|https?://\S+", " ", text)          # no addresses in the index
     text = re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", text)
-    return [w for w in WORD.findall(text.lower()) if len(w) > 1]
+    return [w for w in WORD.findall(text.lower()) if 1 < len(w) < 20 and sum(c.isdigit() for c in w) < 3]
 
 
 def embed(texts):

@@ -22,7 +22,8 @@ way we were what when where which who whose why will with work working works you
 image images video website websites mobile phone computer secure security fast faster speed learn learning student students school""".split())
 NEVER = set("""kill die dead death hate stupid idiot ugly dumb fool sex sexy porn nude naked rape gay lesbian slut whore bitch bastard
 shit fuck fucking ass damn crap dick cock pussy nazi terrorist bomb gun drug drugs racist scam scammer fraudster fake liar thief
-loser trash garbage worst terrible sucks suck penis vagina boob boobs suicide murder kafir""".split())
+loser trash garbage worst terrible sucks suck penis vagina boob boobs suicide murder kafir hacked hacker
+faraz ahmed""".split())   # my name too: questions are about code, not a person
 
 
 def clean(raw):
