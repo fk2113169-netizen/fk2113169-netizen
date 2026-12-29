@@ -11,7 +11,7 @@
 <img src="sky/pulse.svg" width="100%" alt="My public contributions, week by week.">
 
 <!-- ask -->
-<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/ask-66ce46fe45.svg" width="100%" alt="Ask my code anything. Click to ask a question."></a>
+<a href="https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two."><img src="sky/ask-b614203c42.svg" width="100%" alt="Ask my code anything. Click to ask a question."></a>
 <!-- /ask -->
 
 **Try:** [reply to reviews in urdu](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20reply%20to%20reviews%20in%20urdu&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [explain a model decision](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20explain%20a%20model%20decision&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [hand tracking in the browser](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20hand%20tracking%20in%20the%20browser&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.) · [your own question](https://github.com/fk2113169-netizen/fk2113169-netizen/issues/new?title=ask%3A%20&body=Finish%20the%20title%20with%20your%20question%2C%20then%20press%20the%20green%20button.%0AYour%20username%20and%20question%20will%20be%20public%20on%20Faraz%27s%20profile.%20The%20answer%20takes%20a%20minute%20or%20two.)
@@ -40,7 +40,7 @@
 <br>
 
 <!-- galaxy -->
-<img src="sky/galaxy-14b8aa9930.svg" width="100%" alt="A map of my code. Every dot is a piece of a project.">
+<img src="sky/galaxy-580f251be4.svg" width="100%" alt="A map of my code. Every dot is a piece of a project.">
 <!-- /galaxy -->
 </details>
 
