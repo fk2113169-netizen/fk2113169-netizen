@@ -1,4 +1,4 @@
-"""Draws every picture on the profile. Text becomes shapes, so it looks the same everywhere."""
+"""Draws the galaxy, and turns text into shapes. Text becomes shapes, so it looks the same everywhere."""
 import json, math, random
 from html import escape
 from pathlib import Path
@@ -10,10 +10,10 @@ from common import NAMES
 HERE = Path(__file__).resolve().parent
 TITLES = json.loads((HERE / "titles.json").read_text())
 FONT = {}
-for w in (500, 700):
-    f = TTFont(HERE / "fonts" / f"Hanken-{w}.ttf")
+for w, name in ((500, "Hanken-500"), (700, "Hanken-700"), (800, "Hanken-800"), ("mono", "JetBrainsMono-Regular")):
+    f = TTFont(HERE / "fonts" / f"{name}.ttf")
     FONT[w] = (f.getGlyphSet(), f.getBestCmap(), f["head"].unitsPerEm)
-INK, CREAM, DIM, LINE, SUN = "#0d0b09", "#fff7ea", "#b9ae9d", "#3a332b", "#ff6a1f"
+INK, CREAM, DIM, LINE = "#0d0b09", "#fff7ea", "#b9ae9d", "#3a332b"
 COLOR = {a: b for a, b in NAMES.values()}
 EASY = "@media(prefers-reduced-motion:reduce){*{animation:none!important}}"
 
@@ -187,88 +187,3 @@ def place(pts, G, boxes, wide):
                 if best is None or score < best[0]:
                     best = (score, x, y, bx, by)
     return best[1:]
-
-
-def planets(index):
-    L = index["languages"]
-    sql = sum(L.get(k, 0) for k in ("PLpgSQL", "TSQL", "SQL", "PLSQL"))
-    code = {"TypeScript": 0, "C#": 0, "Python": 0, "JavaScript": 0, "Kotlin": 0, "GLSL": 0, "HCL": 0}
-    code = {k: L.get(k, 0) for k in code} | {"SQL": sql}
-    total = sum(L.values()) or 1
-    look = {"TypeScript": "#3f7be8", "C#": "#9a5fe0", "Python": "#ffd02e", "JavaScript": "#ff9a3c", "Kotlin": "#ff6f91",
-            "SQL": "#5fe0a8", "GLSL": "#6fe3ea", "HCL": "#c9a4ff"}
-    rings = [("HCL", "Java"), ("GLSL", "C++"), ("SQL", "JavaScript"), ("C#", "Kotlin"), ("TypeScript", "Python")]
-    cx, cy, out = 450, 455, [dust(900, 860, 200, 21)]
-    out.append('<defs><radialGradient id="s"><stop offset="0" stop-color="#ff6a1f" stop-opacity=".5"/><stop offset="1" stop-color="#ff6a1f" stop-opacity="0"/></radialGradient></defs>')
-    out.append(f'<circle cx="{cx}" cy="{cy}" r="150" fill="url(#s)"/><circle cx="{cx}" cy="{cy}" r="50" fill="{SUN}"/>')
-    for i, pair in enumerate(rings):
-        rx = 146 + i * 60; ry = rx * .72
-        out.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry:.0f}" fill="none" stroke="#6b6053" stroke-width="1.5"/>')
-        for j, n in enumerate(pair):
-            a = math.radians(i * 72 + 20 + j * 180)
-            x, y = rx * math.cos(a), ry * math.sin(a)
-            loop = f"M{x:.0f} {y:.0f}A{rx} {ry:.0f} 0 0 1 {-x:.0f} {-y:.0f}A{rx} {ry:.0f} 0 0 1 {x:.0f} {y:.0f}"
-            share = code.get(n, 0) / total * 100
-            r = 13 if n not in code else 13 + math.sqrt(share) * 5.6
-            ball = (f'<circle r="{r:.0f}" fill="{INK}" stroke="{CREAM}" stroke-width="3"/>' if n not in code else
-                    f'<circle r="{r:.0f}" fill="{look[n]}"/><path d="M{-r * .72:.0f} {r * .69:.0f}A{r:.0f} {r:.0f} 0 0 0 {r * .98:.0f} {-r * .2:.0f}A{r * 1.25:.0f} {r * 1.25:.0f} 0 0 1 {-r * .72:.0f} {r * .69:.0f}" fill="#000" opacity=".22"/>')
-            pct = "" if n not in code else (f"{share:.0f}%" if share >= 1 else "under 1%")
-            lab = text(n, 0, r + 25, 24, CREAM, 700, "middle", f'stroke="{INK}" stroke-width="5" paint-order="stroke"') + (text(pct, 0, r + 48, 20, DIM, at="middle", extra=f'stroke="{INK}" stroke-width="4" paint-order="stroke"') if pct else "")
-            out.append(f'<g transform="translate({cx} {cy})"><g transform="translate({x:.0f} {y:.0f})">{ball}{lab}'
-                       f'<animateTransform attributeName="transform" type="translate" dur="180s" repeatCount="indefinite" values="{orbit(rx, ry, a)}"/></g></g>')
-    out.append(title("Languages", 38, 84, 70) + text("Bigger planet, more code", 860, 60, 24, CREAM, 700, "end")
-               + text("Hollow: used, no public code yet", 860, 90, 20, DIM, at="end"))
-    return page(900, 860, "".join(out), "Programming languages as planets, sized by how much code is in the public repos: " + ", ".join(f"{k} {v / total * 100:.0f}%" for k, v in code.items()) + ", C++, Java")
-
-
-def orbit(rx, ry, a, n=72):
-    return ";".join(f"{rx * math.cos(a + 2 * math.pi * i / n):.1f} {ry * math.sin(a + 2 * math.pi * i / n):.1f}" for i in range(n + 1))
-
-
-STARS = [  # name, where its title sits, colour, stars (x, y, name, label side), lines
-    ("AI", 60, 176, "#ffd02e", [(80, 250, "Claude", "r"), (190, 330, "Gemini", "r"), (92, 415, "Ollama", "r"), (255, 440, "FAISS", "r"), (150, 520, "Qwen fine-tuning", "r"),
-                                (335, 232, "MediaPipe", "r"), (372, 350, "LightGBM", "r"), (400, 500, "scikit-learn", "r")],
-     [(0, 1), (1, 2), (1, 3), (3, 4), (1, 5), (5, 6), (6, 3), (6, 7)]),
-    ("Building", 590, 176, "#6f9bff", [(610, 245, "Next.js", "r"), (740, 318, "React", "r"), (640, 370, "Node.js", "r"), (765, 430, "FastAPI", "r")], [(0, 1), (1, 2), (2, 3), (0, 2)]),
-    ("Automation", 60, 640, "#ff7a2b", [(85, 710, "n8n", "r"), (200, 782, "Make", "r"), (90, 862, "Zapier", "r"), (262, 866, "WhatsApp API", "r")], [(0, 1), (1, 2), (1, 3)]),
-    ("Data and hosting", 500, 580, "#5fe0a8", [(530, 655, "PostgreSQL", "r"), (725, 722, "Supabase", "r"), (545, 775, "Docker", "r"), (735, 830, "Vercel", "r"), (600, 868, "GitHub", "r")],
-     [(0, 1), (1, 2), (2, 3), (3, 4), (0, 2)]),
-]
-
-
-def tools():
-    out = [dust(900, 1140, 260, 33)]
-    for i, (n, tx, ty, c, stars, links) in enumerate(STARS):
-        out.append(title(n, tx, ty, 38, c))
-        out.append(f'<path d="{"".join(f"M{stars[a][0]} {stars[a][1]}L{stars[b][0]} {stars[b][1]}" for a, b in links)}" stroke="{c}" stroke-opacity=".55" stroke-width="2"/>')
-        for k, (x, y, s, _) in enumerate(stars):
-            out.append(f'<circle cx="{x}" cy="{y}" r="17" fill="{c}" opacity=".18"/><circle cx="{x}" cy="{y}" r="7" fill="{c}"/><circle class="t t{(i + k) % 3}" cx="{x}" cy="{y}" r="7" fill="#fff"/>')
-            out.append(text(s, x + 20, y + 8, 25, CREAM, 700, extra=f'stroke="{INK}" stroke-width="4" paint-order="stroke"'))
-    out.append(f'<path d="M40 922H860" stroke="{LINE}" stroke-width="2"/>')
-    for x, h, rows in ((40, "I study", ("Computer Science", "Iqra University", "Islamabad, 2024 to 2028")), (370, "I speak", ("Balochi and Urdu", "English", "Sindhi")),
-                       (620, "I play", ("Chess and boxing", "Cricket, badminton", "Weights, photography"))):
-        out.append(title(h, x, 976, 36, SUN) + "".join(text(r, x, 1015 + k * 34, 23, CREAM if k == 0 else DIM) for k, r in enumerate(rows)))
-    out.append(title("Tools", 38, 84, 70) + text("What I build with", 860, 78, 24, CREAM, 700, "end"))
-    css = ".t{opacity:0;animation:t 5s infinite}.t1{animation-delay:1.7s}.t2{animation-delay:3.4s}@keyframes t{0%,60%,100%{opacity:0}80%{opacity:1}}"
-    label = "Tools as constellations. " + ". ".join(n + ": " + ", ".join(s[2] for s in st) for n, _, _, _, st, _ in STARS) + ". Studies Computer Science at Iqra University, Islamabad, 2024 to 2028. Speaks Balochi, Urdu, English and Sindhi."
-    return page(900, 1120, "".join(out), label, css)
-
-
-TILES = [  # file, name, background, text colour, line, line, link word
-    ("knot", "Knot", "#c8440a", "#ffeeda", "My student team", "reports to an AI.", "Open Knot"),
-    ("frreviews", "FRreviews", "#173fc4", "#ffffff", "Catches the review", "before they walk out.", "Visit FRreviews"),
-    ("ayini", "Ayini", "#0b3324", "#dff2df", "The Constitution of", "Pakistan, ready to answer.", "Read the code"),
-    ("medride", "MEDride", "#f0b91b", "#17130a", "The rider names a price.", "The driver takes it or not.", "Read the code"),
-    ("aurajob", "AuraJob", "#0f4a4c", "#d9fff0", "Drop in one CV. It finds", "jobs and drafts the letter.", "Try AuraJob"),
-    ("terra", "Terra", "#4b1f6b", "#f3e4ff", "Repairs a failed Terraform", "run. A person approves.", "Read the code"),
-]
-
-
-def tile(n, bg, fg, a, b, go):
-    body = title(n, 28, 70, 56, fg) + text(a, 29, 116, 25, fg) + text(b, 29, 147, 25, fg)
-    body += text(go, 29, 206, 25, fg, 700) + f'<path d="M29 215H{29 + width(go, 25, 700):.0f}" stroke="{fg}" stroke-width="2"/>'
-    return page(440, 236, body, f"{n}. {a} {b}", bg=bg)
-
-
-def link(n, bg, fg):
-    return page(440, 96, title(n, 28, 64, 46, fg) + f'<path d="M372 62L402 32M378 32H402V56" fill="none" stroke="{fg}" stroke-width="4"/>', n, bg=bg)

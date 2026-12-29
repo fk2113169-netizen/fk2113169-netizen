@@ -1,14 +1,15 @@
-"""Answers visitors' questions by searching the code, then redraws the galaxy.
+"""Answers visitors' questions by searching the code, then redraws the page.
 
 python ask.py issues        answer every open issue whose title starts with "ask:"
 python ask.py reply         post the answers and close those issues (after the push)
 python ask.py say "words"   put a sample question in the sky
-python ask.py draw          redraw everything
+python ask.py draw          redraw everything with fresh numbers
 """
 import hashlib, json, math, re, subprocess, sys, time
 from urllib.parse import quote
 import numpy as np
-import draw
+import draw, orbit
+from activity import activity
 from common import DATA, NAMES, OWNER, ROOT, embed, load, words
 
 SKY, ASKS, REPLIES = ROOT / "sky", DATA / "asks.json", ROOT / ".replies.json"
@@ -80,25 +81,29 @@ def table(index, hits):
 def redraw(index, v, asks):
     SKY.mkdir(exist_ok=True)
     now = [dict(a, hits=search(a["q"], index, v)) for a in asks[:SHOWN]]
-    svg = draw.galaxy(index, now)
-    name = f"galaxy-{hashlib.sha256(svg.encode()).hexdigest()[:10]}.svg"
-    for old in SKY.glob("galaxy-*.svg"):
-        if old.name != name:
+    act = activity()
+    dynamic = {"galaxy": draw.galaxy(index, now), "ask": orbit.box(index, now)}
+    names = {}
+    for kind, svg in dynamic.items():                       # a new name each time, so nobody sees an old copy
+        names[kind] = f"{kind}-{hashlib.sha256(svg.encode()).hexdigest()[:10]}.svg"
+    fixed = {"orbit": orbit.header(), "about": orbit.about(index["languages"], act["repos"]), "pulse": orbit.pulse(act["weeks"]), "build": orbit.heading("What I build"),
+             "portfolio": orbit.button("Portfolio", "#ffd02e", "#0d1117"), "linkedin": orbit.button("LinkedIn", "#0a66c2", "#ffffff"), "button": orbit.button("Ask my code", "#2b333d", "#ffffff")}
+    fixed |= {t[0]: orbit.tile(*t[1:]) for t in orbit.TILES}
+    files = {names[k]: v for k, v in dynamic.items()} | {f"{k}.svg": v for k, v in fixed.items()}
+    for old in SKY.glob("*.svg"):
+        if old.name not in files:
             old.unlink()
-    (SKY / name).write_text(svg, encoding="utf8", newline="\n")
-    (SKY / "languages.svg").write_text(draw.planets(index), encoding="utf8", newline="\n")
-    (SKY / "tools.svg").write_text(draw.tools(), encoding="utf8", newline="\n")
-    for t in draw.TILES:
-        (SKY / f"{t[0]}.svg").write_text(draw.tile(*t[1:]), encoding="utf8", newline="\n")
-    (SKY / "portfolio.svg").write_text(draw.link("Portfolio", "#ffd02e", "#0d0b09"), encoding="utf8", newline="\n")
-    (SKY / "linkedin.svg").write_text(draw.link("LinkedIn", "#ff6a1f", "#0d0b09"), encoding="utf8", newline="\n")
+    for name, svg in files.items():
+        (SKY / name).write_text(svg, encoding="utf8", newline="\n")
     a = now[0]
     who = f'<b>@{a["by"]}</b> asked' if a.get("by") else "Sample question:"
-    block = (f'<a href="{ask_link("")}"><img src="sky/{name}" width="100%" alt="A map of my code. Every dot is a piece of a project. Click to ask it something."></a>\n\n'
-             f'{who} <b>{a["q"]}</b>\n\n{table(index, a["hits"])}')
+    blocks = {"ask": f'<a href="{ask_link("")}"><img src="sky/{names["ask"]}" width="100%" alt="Ask my code anything. Click to ask a question."></a>',
+              "links": f'{who} <b>{a["q"]}</b>\n\n{table(index, a["hits"])}',
+              "galaxy": f'<img src="sky/{names["galaxy"]}" width="100%" alt="A map of my code. Every dot is a piece of a project.">'}
     page = ROOT / "README.md"
     text = page.read_text(encoding="utf8")
-    text = re.sub(r"(<!-- sky -->).*?(<!-- /sky -->)", lambda m: f"{m[1]}\n{block}\n{m[2]}", text, flags=re.S)
+    for k, b in blocks.items():
+        text = re.sub(rf"(<!-- {k} -->).*?(<!-- /{k} -->)", lambda m: f"{m[1]}\n{b}\n{m[2]}", text, flags=re.S)
     page.write_text(text, encoding="utf8", newline="\n")
 
 
